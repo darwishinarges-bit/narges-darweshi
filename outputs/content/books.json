@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "title_en": "The Orchard Under Snow",
+      "title_fa": "باغ زیر برف",
+      "meta_en": "Memoir · Forthcoming",
+      "meta_fa": "خاطره‌نگاری · در دست انتشار",
+      "description_en": "A daughter returns to a farm abandoned for twenty years and finds a ledger of debts written in her mother's hand.",
+      "description_fa": "دختری به مزرعه‌ای بازمی‌گردد که بیست سال رها شده و دفتر بدهی‌هایی را می‌یابد که با دست‌خط مادرش نوشته شده است.",
+      "link_label_en": "Request updates",
+      "link_label_fa": "دریافت خبر",
+      "link_url": "#letter",
+      "cover_image": "",
+      "cover_style": "cover-one"
+    },
+    {
+      "title_en": "The House of Small Rivers",
+      "title_fa": "خانه رودهای کوچک",
+      "meta_en": "Short stories · Available now",
+      "meta_fa": "داستان کوتاه · منتشر شده",
+      "description_en": "A coastal family story about inheritance, disappearance, and the price of telling the truth late.",
+      "description_fa": "داستان خانواده‌ای ساحلی درباره میراث، ناپدید شدن و بهای دیر گفتن حقیقت.",
+      "link_label_en": "Find a copy",
+      "link_label_fa": "یافتن نسخه",
+      "link_url": "#letter",
+      "cover_image": "",
+      "cover_style": "cover-two"
+    },
+    {
+      "title_en": "Rooms for Weather",
+      "title_fa": "اتاق‌هایی برای هوا",
+      "meta_en": "Stories · Available now",
+      "meta_fa": "داستان‌ها · منتشر شده",
+      "description_en": "Stories on travel, language, grief, teaching, and the odd mercy of ordinary mornings.",
+      "description_fa": "داستان‌هایی درباره سفر، زبان، اندوه، آموزش و مهربانی عجیب صبح‌های معمولی.",
+      "link_label_en": "Read excerpt",
+      "link_label_fa": "خواندن بخش",
+      "link_url": "#letter",
+      "cover_image": "",
+      "cover_style": "cover-three"
+    }
+  ]
+}
